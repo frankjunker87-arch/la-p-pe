@@ -45,6 +45,7 @@
     <Compile Include="ProductoLogica.cs" />
     <Compile Include="TipoLogica.cs" />
     <Compile Include="FamiliaLogica.cs" />
+    <Compile Include="ProveedorLogica.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

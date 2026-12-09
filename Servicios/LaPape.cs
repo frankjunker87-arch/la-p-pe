@@ -13,6 +13,7 @@ namespace Servicios
         private MarcaLogica contextoMarca;
         private TipoLogica contextoTipo;
         private FamiliaLogica contextoFamilia;
+        private ProveedorLogica contextoProveedor;
 
         public LaPape()
         {
@@ -20,6 +21,7 @@ namespace Servicios
             contextoMarca = new MarcaLogica();
             contextoTipo = new TipoLogica();
             contextoFamilia = new FamiliaLogica();
+            contextoProveedor = new ProveedorLogica();
             contextoProdcuto = new ProductoLogica();
         }
 
@@ -60,7 +62,7 @@ namespace Servicios
 
         public Cat_Provedores EliminarProveedor(Cat_Provedores producto)
         {
-            throw new NotImplementedException();
+            return contextoProveedor.Eliminar(producto);
         }
 
         public Cat_Tipos_Prodcutos EliminarTipo(Cat_Tipos_Prodcutos tipoProducto)
@@ -105,7 +107,7 @@ namespace Servicios
 
         public Cat_Provedores InsertarProveedor(Cat_Provedores proveedor)
         {
-            throw new NotImplementedException();
+            return contextoProveedor.Insertar(proveedor);
         }
 
         public Cat_Tipos_Prodcutos InsertarTipo(Cat_Tipos_Prodcutos tipoProducto)
@@ -151,7 +153,7 @@ namespace Servicios
 
         public IEnumerable<Cat_Provedores> ListarProveedor()
         {
-            throw new NotImplementedException();
+            return contextoProveedor.Listar();
         }
 
         public IEnumerable<Cat_Tipos_Prodcutos> ListarTipo()
@@ -196,7 +198,7 @@ namespace Servicios
 
         public Cat_Provedores ModificarProveedor(Cat_Provedores producto)
         {
-            throw new NotImplementedException();
+            return contextoProveedor.Modificar(producto);
         }
 
         public Cat_Tipos_Prodcutos ModificarTipo(Cat_Tipos_Prodcutos tipoProducto)
